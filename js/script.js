@@ -5,6 +5,9 @@ $(document).ready(function(){
     // for(picName of myPic)
     //     console.log(picName);
 
+
+
+    
     // for(i in myPic)
     //     console.log(i , myPic[i]);
         
